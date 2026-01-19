@@ -1,0 +1,13 @@
+# Large raw data
+drkg.tsv
+drkg_pretrained/
+
+# Models & embeddings
+*.npy
+*.joblib
+node2vec_results/node2vec_embeddings.model
+
+# Python cache
+__pycache__/
+*.pyc
+
